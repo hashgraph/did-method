@@ -1,7 +1,15 @@
-% Hedera Hashgraph DID Method Specification
-% Authors: Paul Madsen, Jo Vercammen, Derek Munneke
-% Version: 1.0
-<!-- [pandoc `title block`](https://pandoc.org/MANUAL.html#extension-pandoc_title_block) -->
+---
+title: Hedera Hashgraph DID Method Specification
+description: The did:hedera method is a W3C-compliant Decentralized Identifier method that uses the Hedera Consensus Service (HCS) as a verifiable, append-only log for DID operations.
+author:
+  - Paul Madsen
+  - Jo Vercammen
+  - Derek Munneke
+version: 1.0
+date: 2024-05-11
+tags: [did, hedera]
+---
+
 
 **Table of Contents** 
 
